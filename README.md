@@ -1,2 +1,21 @@
-# Movie.-info.card
-A web project where users click buttons to view short details of the movie this info size build with html css js showing  daynami content of popular films
+# Movie.-info.car<!DOCTYPE html>                  
+<html lang="en">                  
+<head>                  
+  <meta charset="UTF-8">                  
+  <title>prabhash movies</title>                  
+  <style>                  
+  body {                  
+    background-color: purple;                  
+    color: white;                  
+  }                  
+</style>                  
+</head>                  
+<body>                  
+  <h2 id="msg">Click any button</h2>                  
+  <button onclick="btn1()">Button 1</button>                  
+  <button onclick="btn2()">movie 2</button>                  
+  <button onclick="btn3()">Button 3</button>                  
+  <centre>                  
+  </script>                  
+</body>                  
+</html>
